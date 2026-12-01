@@ -348,3 +348,31 @@ footer div p{
     text-align: center;
     padding: 0 20px;
 }
+
+/* Biografia.html*/
+
+section.hero{
+    background-image: url("../img/Cuarteto090909.webp");
+    background-size: 100% 100%;
+    height: 50vh;
+}
+
+.violeta{
+    background-color: #ce76f4;
+}
+
+.violeta h1{
+    color: #300074;  
+    text-align: center; 
+}
+
+main div{
+    display:flex;
+    flex-wrap: wrap;
+   align-content: center;
+}
+
+.violeta main div p{
+    text-align: center;
+    border: #1877f2 solid 5px;
+}
