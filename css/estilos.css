@@ -348,3 +348,26 @@ footer div p{
     text-align: center;
     padding: 0 20px;
 }
+
+/* seccion de tienda */
+
+main{
+    border: solid 5px violet;
+}
+
+main div{
+    border: solid 5px #ff0000;
+    margin: 20px 0 20px 0;
+}
+
+main div h2{
+    text-align: center;
+    color: rgb(110, 194, 236);
+}
+
+main div img{
+    width: 80%;
+    margin: auto;
+    margin-bottom: 20px ;
+    border-radius: 50px;
+}
